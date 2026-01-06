@@ -1,0 +1,15 @@
+# Ignore Python cache and temporary folders
+__pycache__/
+*.pyc
+
+# Ignore temporary cloned source repo
+head-pose-estimation-tmp/
+
+# Ignore nested duplicate assets folder
+assets/assets/
+
+# Ignore IDE/OS junk
+.vscode/
+*.log
+.DS_Store
+Thumbs.db
